@@ -1,0 +1,57 @@
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local model weights and tokenizer caches
+models/
+.cache/
+
+# Downloaded datasets and generated experiment artifacts
+data/raw/
+results/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# LibreOffice lock files
+.~lock.*#
